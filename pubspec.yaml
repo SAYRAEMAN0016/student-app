@@ -1,0 +1,27 @@
+name: student_record_manager_complete
+description: Complete offline-first Student Record Management App in Flutter & Dart with local persistence, Supabase PostgreSQL SQL schema, and automatic background sync.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.3.2
+  supabase_flutter: ^2.8.4
+  connectivity_plus: ^6.1.0
+  provider: ^6.1.2
+  uuid: ^4.4.0
+  intl: ^0.19.0
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
